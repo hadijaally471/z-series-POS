@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded',function(){
         e.preventDefault();
         // Disable only once the user actually confirms — not here, or Cancel
         // would leave the button permanently stuck disabled.
-        showConfirm(msg, ()=>{ disableSubmitButton(this); this.submit(); });
+        showConfirm(msg, ()=>{ disableSubmitButton(this); this.submit(); }, this.dataset.confirmOk);
       } else {
         if(!confirm(msg)){e.preventDefault();} else { disableSubmitButton(this); }
       }
@@ -177,7 +177,9 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 
 // Global custom confirm modal helper
-function showConfirm(message, onOk){
+// okLabel (optional, e.g. from a form's data-confirm-ok) replaces the default
+// "Delete" button text for confirmations that aren't deletions.
+function showConfirm(message, onOk, okLabel){
   const modal = document.getElementById('global-confirm');
   if(!modal) {
     // fallback to native
@@ -199,7 +201,7 @@ function showConfirm(message, onOk){
   } else {
     if (icon) { icon.style.background = 'rgba(239,68,68,0.12)'; icon.style.borderColor = 'rgba(239,68,68,0.25)'; icon.innerHTML = ''; }
     if (title) title.textContent = 'Are you sure?';
-    okBtn.textContent = 'Delete';
+    okBtn.textContent = okLabel || 'Delete';
     okBtn.className = 'btn btn-danger';
   }
   openModal('global-confirm');
