@@ -51,7 +51,8 @@ $available_privileges = [
     'users' => 'Users',
     'billiards' => 'Uzunguni Billiards',
     'wifi_billing' => 'WiFi Billing',
-    'korosho' => 'Korosho'
+    'korosho' => 'Korosho',
+    'manzese' => 'Manzese Branch'
 ];
 
 $msg = '';

@@ -271,6 +271,20 @@ const KOROSHO_PRODUCT_CATALOG = [
     'Korosho vipande',
 ];
 
+// Product catalog for the standalone Manzese Branch module (manzese_inventory.php)
+// — the branch sells only Z Series and Master 23 products.
+const MANZESE_PRODUCT_CATALOG = [
+    'Master 23 Special for Tiles (1L)',
+    'Master 23 Special for Tiles (1L) (6pc)',
+    'Master 23 Special for Tiles (5L)',
+    'Master 23 Tiles and Sink Cleaner (1L)',
+    'Master 23 Tiles and Sink Cleaner (1L) (6pc)',
+    'Master 23 Tiles and Sink Cleaner (5L)',
+    'Z Series Tiles and Sink Cleaner (1L)',
+    'Z Series Tiles and Sink Cleaner (1L) (6pc)',
+    'Z Series Tiles and Sink Cleaner (5L)',
+];
+
 // Get setting
 function getSetting($conn, $key) {
     $stmt = $conn->prepare("SELECT setting_value FROM settings WHERE setting_key = ?");

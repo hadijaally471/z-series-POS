@@ -120,6 +120,11 @@ $business_name = getSetting($conn, 'business_name') ?: 'Z-Series Products';
   <a href="korosho.php" class="nav-item <?= in_array($current_page,['korosho','korosho_pos','korosho_inventory','korosho_reports','korosho_customers','korosho_employees','korosho_debts','korosho_purchase_orders','korosho_expenses'],true)?'active':'' ?>"><span class="nav-icon">🥜</span> Korosho Sales</a>
   <?php endif; ?>
 
+  <div class="sidebar-section">Manzese Branch</div>
+  <?php if(hasPrivilege('manzese')): ?>
+  <a href="manzese.php" class="nav-item <?= in_array($current_page,['manzese','manzese_pos','manzese_inventory','manzese_reports','manzese_customers','manzese_employees','manzese_debts','manzese_purchase_orders','manzese_expenses'],true)?'active':'' ?>"><span class="nav-icon">🏪</span> Manzese Branch</a>
+  <?php endif; ?>
+
   <div class="sidebar-section">Management</div>
   <?php if(hasPrivilege('reports')): ?>
   <a href="reports.php" class="nav-item <?= $current_page==='reports'?'active':'' ?>"><span class="nav-icon">📈</span> Reports</a>
