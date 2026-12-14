@@ -53,7 +53,8 @@ $available_privileges = [
     'wifi_billing' => 'WiFi Billing',
     'korosho' => 'Korosho',
     'manzese' => 'Manzese Branch',
-    'bustani' => 'Bustani'
+    'bustani' => 'Bustani',
+    'zcc' => 'Z Series Cleaning (ZCC)'
 ];
 
 $msg = '';
