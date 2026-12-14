@@ -240,7 +240,7 @@ function tzs($amount) {
 
 // Human-readable product unit label
 function unitLabel($unit) {
-    $labels = ['kg' => 'kg', 'half_kg' => 'Half Kg', 'quarter_kg' => 'Quarter Kg', 'pc' => 'pc', 'ctns' => 'ctns', 'half_ctns' => 'Half Carton'];
+    $labels = ['kg' => 'kg', 'half_kg' => 'Half Kg', 'quarter_kg' => 'Quarter Kg', 'pc' => 'pc', 'ctns' => 'ctns', 'half_ctns' => 'Half Carton', 'cup' => 'Cup', 'bottle_500ml' => '500ml Bottle'];
     return $labels[$unit] ?? $unit;
 }
 
