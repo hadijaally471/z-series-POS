@@ -46,6 +46,7 @@ services:
       - ./migration_2026-08-22_korosho_purchase_orders.sql:/docker-entrypoint-initdb.d/19-migration_2026-08-22_korosho_purchase_orders.sql
       - ./migration_2026-08-22_korosho_expenses.sql:/docker-entrypoint-initdb.d/20-migration_2026-08-22_korosho_expenses.sql
       - ./migration_2026-12-14_manzese_branch.sql:/docker-entrypoint-initdb.d/21-migration_2026-12-14_manzese_branch.sql
+      - ./migration_2026-12-14_bustani.sql:/docker-entrypoint-initdb.d/22-migration_2026-12-14_bustani.sql
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
       interval: 5s

@@ -125,6 +125,11 @@ $business_name = getSetting($conn, 'business_name') ?: 'Z-Series Products';
   <a href="manzese.php" class="nav-item <?= in_array($current_page,['manzese','manzese_pos','manzese_inventory','manzese_reports','manzese_customers','manzese_employees','manzese_debts','manzese_purchase_orders','manzese_expenses'],true)?'active':'' ?>"><span class="nav-icon">🏪</span> Manzese Branch</a>
   <?php endif; ?>
 
+  <div class="sidebar-section">Bustani</div>
+  <?php if(hasPrivilege('bustani')): ?>
+  <a href="bustani.php" class="nav-item <?= in_array($current_page,['bustani','bustani_pos','bustani_inventory','bustani_reports','bustani_customers','bustani_employees','bustani_debts','bustani_purchase_orders','bustani_expenses'],true)?'active':'' ?>"><span class="nav-icon">🧃</span> Bustani Juices</a>
+  <?php endif; ?>
+
   <div class="sidebar-section">Management</div>
   <?php if(hasPrivilege('reports')): ?>
   <a href="reports.php" class="nav-item <?= $current_page==='reports'?'active':'' ?>"><span class="nav-icon">📈</span> Reports</a>
